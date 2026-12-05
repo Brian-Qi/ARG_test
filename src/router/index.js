@@ -198,15 +198,15 @@ function setRobots(value) {
 // 唯一例外：第零笔是元秘密，仅完整达成灰结局后可达，防直接输 URL 绕过。
 router.beforeEach((to) => {
   if (to.meta.mode !== 'vault') return true
-  // 从「全图」进入的本次会话：B 面合法放行，二级跳转也不计捷径
-  if (game.mapPass()) return true
   const root = '/' + to.path.split('/')[1]
-  // 隐藏结局：仅完整达成一次灰结局后可达（强行访问 = 走捷径）
+  // 第零笔优先判：它是最硬的门，不能被「全图通行」这类会话放行绕过
   if (root === '/strike-zero') {
     if (game.state.ending === 'grey') return true
     game.takeShortcut()
     return { path: '/', replace: true }
   }
+  // 从「全图」进入的本次会话：B 面合法放行，二级跳转也不计捷径
+  if (game.mapPass()) return true
   // B 面入口门槛：见过第 0 页 + 解锁族谱 + 在馆藏检索里搜过「沈砚秋」
   if (seenHidden() && familyUnlocked() && shenSearched()) return true
   // 非法直入：判定落在 ARG 根，不在检索页停留
