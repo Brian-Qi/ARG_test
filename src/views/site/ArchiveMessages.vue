@@ -32,7 +32,7 @@
 
     <div v-else class="archive-panel msg-empty">
       <p role="status">暂无消息。</p>
-      <RouterLink class="back-link" to="/services/feedback">去提交申请</RouterLink>
+      <RouterLink class="back-link" to="/services/authorization">去提交申请</RouterLink>
     </div>
 
     <!-- 清空确认 -->
