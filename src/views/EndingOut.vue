@@ -99,7 +99,7 @@ function reset() {
 }
 .ep-seal {
   position: absolute;
-  top: 26px;
+  bottom: 26px;
   right: 30px;
   z-index: 2;
   width: 64px;
@@ -197,7 +197,7 @@ function reset() {
     width: 50px;
     height: 50px;
     font-size: 26px;
-    top: 14px;
+    bottom: 14px;
     right: 14px;
   }
 }
