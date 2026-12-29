@@ -6,7 +6,6 @@
         <p class="ep-kicker">结账 · 五人出账</p>
         <h1>五人出账</h1>
       </figcaption>
-      <span class="ep-seal">还</span>
     </figure>
 
     <div class="ep-copy">
@@ -97,25 +96,6 @@ function reset() {
     0 0 30px rgba(240, 200, 132, 0.5),
     0 2px 10px #000;
 }
-.ep-seal {
-  position: absolute;
-  bottom: 26px;
-  right: 30px;
-  z-index: 2;
-  width: 64px;
-  height: 64px;
-  border-radius: 6px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: 'Ma Shan Zheng', serif;
-  font-size: 34px;
-  border: 2px solid #c9a25a;
-  color: #f0c884;
-  background: rgba(24, 16, 6, 0.5);
-  transform: rotate(-6deg);
-  box-shadow: 0 0 24px rgba(201, 162, 90, 0.35);
-}
 .ep-copy {
   max-width: 660px;
   margin: 34px auto 0;
@@ -192,13 +172,6 @@ function reset() {
   }
   .ep-hero h1 {
     letter-spacing: 0.1em;
-  }
-  .ep-seal {
-    width: 50px;
-    height: 50px;
-    font-size: 26px;
-    bottom: 14px;
-    right: 14px;
   }
 }
 </style>
