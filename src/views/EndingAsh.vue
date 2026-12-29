@@ -1,4 +1,4 @@
-﻿<template>
+<template>
   <section class="ending-page ending-grey">
     <figure class="ep-hero">
       <img :src="art" alt="" width="1672" height="941" />
@@ -9,7 +9,6 @@
         <p class="ep-kicker">结账 · 账已焚</p>
         <h1>账已焚</h1>
       </figcaption>
-      <span class="ep-seal">焚</span>
     </figure>
 
     <div class="ep-copy">
@@ -154,26 +153,6 @@ function emberStyle(n) {
   color: #c9c4b6;
   text-shadow: 0 2px 12px #000;
 }
-.ep-seal {
-  position: absolute;
-  top: 26px;
-  right: 30px;
-  z-index: 3;
-  width: 64px;
-  height: 64px;
-  border-radius: 6px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: 'Ma Shan Zheng', serif;
-  font-size: 34px;
-  border: 2px solid rgba(150, 145, 130, 0.7);
-  color: #cfc7b4;
-  background: rgba(20, 19, 17, 0.5);
-  transform: rotate(-6deg);
-  box-shadow: 0 0 22px rgba(120, 118, 110, 0.3);
-  animation: seal-in 0.7s cubic-bezier(0.2, 1.4, 0.4, 1) 0.65s both;
-}
 .ep-copy {
   max-width: 660px;
   margin: 34px auto 0;
@@ -247,22 +226,10 @@ function emberStyle(n) {
     transform: translateY(0);
   }
 }
-@keyframes seal-in {
-  from {
-    opacity: 0;
-    transform: rotate(-6deg) scale(0.35);
-  }
-  to {
-    opacity: 1;
-    transform: rotate(-6deg) scale(1);
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .ep-hero,
   .ep-hero img,
   .ep-cap,
-  .ep-seal,
   .ep-copy {
     animation: none;
   }
@@ -279,13 +246,6 @@ function emberStyle(n) {
   .ep-cap {
     left: 20px;
     bottom: 18px;
-  }
-  .ep-seal {
-    width: 50px;
-    height: 50px;
-    font-size: 26px;
-    top: 14px;
-    right: 14px;
   }
 }
 </style>
